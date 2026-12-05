@@ -225,3 +225,4 @@ Originally developed as the final project for the **Machine Learning** course, M
 Made by 💜 **[Maria Jose Ospina](https://github.com/naksu707)** 💜
 
 </div>
+
